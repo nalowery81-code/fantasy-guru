@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-27T18:54:19.596Z",
+  "generated_at": "2026-11-28T17:29:33.199Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4267,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -12626,7 +12626,7 @@
       "sleeper_id": "10214",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -20602,7 +20602,7 @@
       "name": "Jack Stoll",
       "normalized_name": "jackstoll",
       "position": "TE",
-      "team": "SF",
+      "team": "LAR",
       "sleeper_id": "7946",
       "espn_id": null,
       "gsis_id": null,
