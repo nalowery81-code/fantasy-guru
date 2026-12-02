@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "season": 2026,
-  "generated_at": "2026-11-30 22:29:55 UTC",
+  "generated_at": "2026-12-02 06:52:32 UTC",
   "source": "ffanalytics independent crowd consensus",
   "projection_type": "season_projection_stats",
   "scoring_basis": "unscored source-stat consensus; score at request time with exact league rules",
@@ -202,7 +202,7 @@
         "pass_comp": 2.5,
         "pass_int": 0,
         "pass_tds": 0,
-        "pass_yds": 27.5,
+        "pass_yds": 27,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -223,7 +223,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 1.55,
+      "default_scoring_points": 1.53,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -274,7 +274,7 @@
         "pass_comp": 146.55,
         "pass_int": 6.64,
         "pass_tds": 18.96,
-        "pass_yds": 2683.4,
+        "pass_yds": 2683.7333,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -295,7 +295,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 167.451,
+      "default_scoring_points": 167.4643,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -346,7 +346,7 @@
         "pass_comp": 133.065,
         "pass_int": 5.8367,
         "pass_tds": 16.49,
-        "pass_yds": 2504.84,
+        "pass_yds": 2505.1733,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -367,7 +367,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 166.0916,
+      "default_scoring_points": 166.1049,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -418,7 +418,7 @@
         "pass_comp": 3.28,
         "pass_int": 0.06,
         "pass_tds": 0.07,
-        "pass_yds": 34.87,
+        "pass_yds": 35.37,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -439,7 +439,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 1.5448,
+      "default_scoring_points": 1.5648,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -594,17 +594,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 198.38,
-        "pass_comp": 125.39,
+        "pass_att": 183.88,
+        "pass_comp": 116.39,
         "pass_int": 7.57,
-        "pass_tds": 17.24,
-        "pass_yds": 2146.66,
+        "pass_tds": 16.9067,
+        "pass_yds": 2087.9933,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 25.595,
+        "rush_att": 23.595,
         "rush_tds": 1.3233,
-        "rush_yds": 201.0333
+        "rush_yds": 194.7
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -619,7 +619,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 158.1597,
+      "default_scoring_points": 153.8464,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -630,17 +630,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 161.92,
-        "pass_comp": 103.205,
-        "pass_int": 7.7267,
-        "pass_tds": 14.8833,
-        "pass_yds": 2171.4833,
+        "pass_att": 196.42,
+        "pass_comp": 126.705,
+        "pass_int": 8.3933,
+        "pass_tds": 16.2167,
+        "pass_yds": 2357.15,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 9.51,
+        "rush_att": 12.51,
         "rush_tds": 0.8133,
-        "rush_yds": 57.18
+        "rush_yds": 66.5133
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -655,7 +655,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 132.8107,
+      "default_scoring_points": 144.504,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -706,13 +706,13 @@
         "pass_comp": 77.085,
         "pass_int": 3.515,
         "pass_tds": 5.59,
-        "pass_yds": 820.57,
+        "pass_yds": 821.57,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 5.445,
         "rush_tds": 0.035,
-        "rush_yds": 17.825
+        "rush_yds": 18.325
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -727,7 +727,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 46.6303,
+      "default_scoring_points": 46.7203,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -810,17 +810,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 34.5,
-        "pass_comp": 23,
-        "pass_int": 1,
-        "pass_tds": 2,
-        "pass_yds": 279,
+        "pass_att": 3.5,
+        "pass_comp": 2.5,
+        "pass_int": 0,
+        "pass_tds": 0,
+        "pass_yds": 28.5,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 3.5,
+        "rush_att": 1,
         "rush_tds": 0,
-        "rush_yds": 14.5
+        "rush_yds": 3.5
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -835,7 +835,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 16.11,
+      "default_scoring_points": 1.49,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -949,16 +949,16 @@
       "espn_id": null,
       "consensus_stats": {
         "pass_att": 233.39,
-        "pass_comp": 168.34,
+        "pass_comp": 167.84,
         "pass_int": 5.46,
         "pass_tds": 22,
-        "pass_yds": 2723.7267,
+        "pass_yds": 2722.7267,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 20.3,
         "rush_tds": 1.3767,
-        "rush_yds": 111.0967
+        "rush_yds": 111.43
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -973,7 +973,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 199.9387,
+      "default_scoring_points": 199.9321,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1020,17 +1020,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 162.845,
-        "pass_comp": 104.075,
+        "pass_att": 163.345,
+        "pass_comp": 104.575,
         "pass_int": 5.31,
         "pass_tds": 12.8267,
-        "pass_yds": 2128.1067,
+        "pass_yds": 2130.7733,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 31.045,
+        "rush_att": 31.545,
         "rush_tds": 1.7267,
-        "rush_yds": 236.8367
+        "rush_yds": 237.5033
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -1045,7 +1045,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 153.5446,
+      "default_scoring_points": 153.7179,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1060,7 +1060,7 @@
         "pass_comp": 142.195,
         "pass_int": 5.9933,
         "pass_tds": 16.8533,
-        "pass_yds": 2520.7667,
+        "pass_yds": 2521.4333,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1081,7 +1081,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 169.1717,
+      "default_scoring_points": 169.1983,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1156,7 +1156,7 @@
         "pass_comp": 130.65,
         "pass_int": 6.9833,
         "pass_tds": 17.3533,
-        "pass_yds": 2504.0533,
+        "pass_yds": 2504.3867,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1177,7 +1177,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 179.5705,
+      "default_scoring_points": 179.5838,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1404,17 +1404,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 6.565,
-        "pass_comp": 4.3,
+        "pass_att": 6.065,
+        "pass_comp": 3.8,
         "pass_int": 0.06,
         "pass_tds": 0.05,
-        "pass_yds": 43.385,
+        "pass_yds": 39.385,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 1,
         "rush_tds": 0,
-        "rush_yds": 4.5
+        "rush_yds": 4
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -1429,7 +1429,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 2.2054,
+      "default_scoring_points": 1.9954,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -1444,7 +1444,7 @@
         "pass_comp": 2,
         "pass_int": 0,
         "pass_tds": 0,
-        "pass_yds": 23.5,
+        "pass_yds": 24,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1465,7 +1465,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 1.09,
+      "default_scoring_points": 1.11,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -1516,7 +1516,7 @@
         "pass_comp": 139.135,
         "pass_int": 7.5067,
         "pass_tds": 17.4967,
-        "pass_yds": 2442.7767,
+        "pass_yds": 2442.4433,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1537,7 +1537,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 174.3251,
+      "default_scoring_points": 174.3117,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1620,17 +1620,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 232.27,
-        "pass_comp": 144.225,
-        "pass_int": 7.36,
-        "pass_tds": 14.63,
-        "pass_yds": 2186.7667,
+        "pass_att": 214.77,
+        "pass_comp": 133.725,
+        "pass_int": 7.0267,
+        "pass_tds": 13.9633,
+        "pass_yds": 2115.7667,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 17.78,
+        "rush_att": 16.28,
         "rush_tds": 1.6667,
-        "rush_yds": 124.27
+        "rush_yds": 120.27
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -1645,7 +1645,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 145.3377,
+      "default_scoring_points": 140.431,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1660,7 +1660,7 @@
         "pass_comp": 141.84,
         "pass_int": 6.0633,
         "pass_tds": 14.26,
-        "pass_yds": 2295.1833,
+        "pass_yds": 2295.5167,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1681,7 +1681,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 152.0643,
+      "default_scoring_points": 152.0777,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1834,7 +1834,7 @@
         "pass_comp": 60.055,
         "pass_int": 3.425,
         "pass_tds": 4.565,
-        "pass_yds": 678.405,
+        "pass_yds": 677.905,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1855,7 +1855,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 39.6952,
+      "default_scoring_points": 39.6752,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -1867,10 +1867,10 @@
       "espn_id": null,
       "consensus_stats": {
         "pass_att": 223.32,
-        "pass_comp": 146.86,
+        "pass_comp": 147.36,
         "pass_int": 5.0933,
         "pass_tds": 16.0367,
-        "pass_yds": 2404.0033,
+        "pass_yds": 2405.0033,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -1891,7 +1891,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 177.7015,
+      "default_scoring_points": 177.7415,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -1938,17 +1938,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 206.81,
+        "pass_att": 206.31,
         "pass_comp": 132.805,
         "pass_int": 5.4867,
         "pass_tds": 14.7,
-        "pass_yds": 2055.87,
+        "pass_yds": 2053.2033,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 42.185,
         "rush_tds": 2.64,
-        "rush_yds": 394.8933
+        "rush_yds": 394.56
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -1963,7 +1963,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 178.9041,
+      "default_scoring_points": 178.7641,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -2010,17 +2010,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 194.705,
+        "pass_att": 194.205,
         "pass_comp": 119.555,
         "pass_int": 8.1633,
         "pass_tds": 13.33,
-        "pass_yds": 2142.58,
+        "pass_yds": 2141.9133,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 17.55,
         "rush_tds": 1.2333,
-        "rush_yds": 90.4467
+        "rush_yds": 90.78
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2035,7 +2035,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 129.9779,
+      "default_scoring_points": 129.9845,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -2054,9 +2054,9 @@
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 19.865,
+        "rush_att": 20.365,
         "rush_tds": 1.2833,
-        "rush_yds": 105.0867
+        "rush_yds": 105.42
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2071,7 +2071,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 91.8067,
+      "default_scoring_points": 91.84,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -2118,17 +2118,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 6.95,
-        "pass_comp": 4.655,
-        "pass_int": 0.07,
-        "pass_tds": 0.07,
-        "pass_yds": 43.385,
+        "pass_att": 76.45,
+        "pass_comp": 50.155,
+        "pass_int": 2.07,
+        "pass_tds": 3.07,
+        "pass_yds": 494.385,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 0.5,
+        "rush_att": 7.5,
         "rush_tds": 0,
-        "rush_yds": 2.5
+        "rush_yds": 42
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2143,7 +2143,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 2.0554,
+      "default_scoring_points": 28.5454,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -2194,7 +2194,7 @@
         "pass_comp": 129.275,
         "pass_int": 6.4,
         "pass_tds": 11.7667,
-        "pass_yds": 2074.88,
+        "pass_yds": 2075.5467,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -2215,7 +2215,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 132.8749,
+      "default_scoring_points": 132.9015,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -2458,7 +2458,7 @@
         "pass_comp": 19.255,
         "pass_int": 0.95,
         "pass_tds": 0.915,
-        "pass_yds": 198.495,
+        "pass_yds": 198.995,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
@@ -2479,7 +2479,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 10.9893,
+      "default_scoring_points": 11.0093,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -2490,17 +2490,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 229.8,
-        "pass_comp": 151.865,
-        "pass_int": 6.6767,
-        "pass_tds": 14.4567,
-        "pass_yds": 2319.5567,
+        "pass_att": 156.8,
+        "pass_comp": 102.865,
+        "pass_int": 5.6767,
+        "pass_tds": 12.4567,
+        "pass_yds": 1997.89,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 28.01,
-        "rush_tds": 2.49,
-        "rush_yds": 196.96
+        "rush_att": 19.51,
+        "rush_tds": 2.1567,
+        "rush_yds": 170.6267
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2515,7 +2515,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 163.2149,
+      "default_scoring_points": 141.7149,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -2638,13 +2638,13 @@
         "pass_comp": 17.965,
         "pass_int": 0.885,
         "pass_tds": 0.895,
-        "pass_yds": 194.455,
+        "pass_yds": 196.955,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 4.765,
         "rush_tds": 0.1,
-        "rush_yds": 21.13
+        "rush_yds": 21.63
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2659,7 +2659,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 11.4162,
+      "default_scoring_points": 11.5662,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -2786,9 +2786,9 @@
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
-        "rush_att": 16.035,
+        "rush_att": 15.535,
         "rush_tds": 0.29,
-        "rush_yds": 62.75
+        "rush_yds": 62.25
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2803,7 +2803,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 60.311,
+      "default_scoring_points": 60.261,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -2886,17 +2886,17 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 4,
-        "pass_comp": 2.5,
+        "pass_att": 3.5,
+        "pass_comp": 2,
         "pass_int": 0,
         "pass_tds": 0,
-        "pass_yds": 25.5,
+        "pass_yds": 22,
         "rec": 0,
         "rec_tds": 0,
         "rec_yds": 0,
         "rush_att": 1,
         "rush_tds": 0,
-        "rush_yds": 7
+        "rush_yds": 6
       },
       "stat_source_counts": {
         "pass_att": 2,
@@ -2911,7 +2911,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 1.72,
+      "default_scoring_points": 1.48,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -3390,7 +3390,7 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "pass_att": 231.79,
+        "pass_att": 232.29,
         "pass_comp": 154.02,
         "pass_int": 5.7867,
         "pass_tds": 19.9,
@@ -3431,9 +3431,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 6.78,
+        "rec": 6.28,
         "rec_tds": 0.61,
-        "rec_yds": 64.585,
+        "rec_yds": 62.585,
         "rush_att": 0.5,
         "rush_tds": 0,
         "rush_yds": 2
@@ -3611,9 +3611,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 41.6033,
+        "rec": 41.27,
         "rec_tds": 2.7557,
-        "rec_yds": 379.43,
+        "rec_yds": 374.7633,
         "rush_att": 91.195,
         "rush_tds": 5.4243,
         "rush_yds": 557.9133
@@ -3631,7 +3631,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 142.8143,
+      "default_scoring_points": 142.3477,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -3652,7 +3652,7 @@
         "rec_yds": 141.4333,
         "rush_att": 28.085,
         "rush_tds": 1.3984,
-        "rush_yds": 186.6167
+        "rush_yds": 186.95
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -3667,7 +3667,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 48.045,
+      "default_scoring_points": 48.0783,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -3688,7 +3688,7 @@
         "rec_yds": 98.49,
         "rush_att": 31.405,
         "rush_tds": 1.4566,
-        "rush_yds": 155.4667
+        "rush_yds": 156.1333
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -3703,7 +3703,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 37.7957,
+      "default_scoring_points": 37.8623,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -3827,12 +3827,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 20.5567,
+        "rec": 20.89,
         "rec_tds": 0.759,
-        "rec_yds": 159.3033,
+        "rec_yds": 159.6367,
         "rush_att": 60.28,
         "rush_tds": 1.9843,
-        "rush_yds": 350.3567
+        "rush_yds": 351.3567
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -3847,7 +3847,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 67.426,
+      "default_scoring_points": 67.5593,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -3865,10 +3865,10 @@
         "pass_yds": 0,
         "rec": 8.775,
         "rec_tds": 0.21,
-        "rec_yds": 72.81,
+        "rec_yds": 72.31,
         "rush_att": 25.21,
         "rush_tds": 0.53,
-        "rush_yds": 103.12
+        "rush_yds": 102.62
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -3883,7 +3883,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 22.033,
+      "default_scoring_points": 21.933,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -4120,7 +4120,7 @@
         "rec_yds": 101.3433,
         "rush_att": 96.885,
         "rush_tds": 2.8481,
-        "rush_yds": 558.3733
+        "rush_yds": 558.7067
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -4135,7 +4135,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 84.8317,
+      "default_scoring_points": 84.865,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -4334,7 +4334,7 @@
         "rec": 24.68,
         "rec_tds": 1.2658,
         "rec_yds": 204.8867,
-        "rush_att": 88.83,
+        "rush_att": 88.33,
         "rush_tds": 4.5442,
         "rush_yds": 561.95
       },
@@ -4542,7 +4542,7 @@
         "rec_yds": 104.6767,
         "rush_att": 45.245,
         "rush_tds": 2.467,
-        "rush_yds": 382.7733
+        "rush_yds": 383.44
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -4557,7 +4557,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 65.265,
+      "default_scoring_points": 65.3317,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -4614,7 +4614,7 @@
         "rec_yds": 130.7933,
         "rush_att": 66.335,
         "rush_tds": 3.5669,
-        "rush_yds": 485.4167
+        "rush_yds": 486.4167
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -4629,7 +4629,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 89.741,
+      "default_scoring_points": 89.841,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -4669,12 +4669,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 25.1333,
+        "rec": 24.4667,
         "rec_tds": 1.3283,
-        "rec_yds": 189.8933,
-        "rush_att": 45.44,
+        "rec_yds": 183.56,
+        "rush_att": 41.44,
         "rush_tds": 1.2784,
-        "rush_yds": 208.3633
+        "rush_yds": 195.6967
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -4689,7 +4689,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 55.4657,
+      "default_scoring_points": 53.5657,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -4813,12 +4813,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 18.43,
+        "rec": 17.7633,
         "rec_tds": 0.9017,
-        "rec_yds": 120.32,
-        "rush_att": 113.85,
+        "rec_yds": 114.32,
+        "rush_att": 106.85,
         "rush_tds": 4.1316,
-        "rush_yds": 531.83
+        "rush_yds": 523.4967
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -4833,7 +4833,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 94.415,
+      "default_scoring_points": 93.9817,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -4995,10 +4995,10 @@
         "pass_yds": 0,
         "rec": 22.0567,
         "rec_tds": 1.2829,
-        "rec_yds": 151.22,
+        "rec_yds": 151.5533,
         "rush_att": 88.44,
         "rush_tds": 5.5237,
-        "rush_yds": 611.8567
+        "rush_yds": 611.5233
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5031,10 +5031,10 @@
         "pass_yds": 0,
         "rec": 28.4233,
         "rec_tds": 1.9348,
-        "rec_yds": 220.3867,
-        "rush_att": 106.39,
+        "rec_yds": 220.72,
+        "rush_att": 106.89,
         "rush_tds": 5.8019,
-        "rush_yds": 766.2467
+        "rush_yds": 768.58
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5049,7 +5049,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 145.0833,
+      "default_scoring_points": 145.35,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5068,9 +5068,9 @@
         "rec": 10.1767,
         "rec_tds": 0.8356,
         "rec_yds": 77.2633,
-        "rush_att": 45.045,
+        "rush_att": 44.045,
         "rush_tds": 2.6744,
-        "rush_yds": 277.88
+        "rush_yds": 277.5467
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5085,7 +5085,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 56.5743,
+      "default_scoring_points": 56.541,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5142,7 +5142,7 @@
         "rec_yds": 51.27,
         "rush_att": 48.01,
         "rush_tds": 1.74,
-        "rush_yds": 269.94
+        "rush_yds": 270.2733
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5157,7 +5157,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 43.801,
+      "default_scoring_points": 43.8343,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5320,9 +5320,9 @@
         "rec": 3.06,
         "rec_tds": 0.055,
         "rec_yds": 24.025,
-        "rush_att": 24.215,
+        "rush_att": 23.715,
         "rush_tds": 0.43,
-        "rush_yds": 101.155
+        "rush_yds": 100.155
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5337,7 +5337,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 15.428,
+      "default_scoring_points": 15.328,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -5466,7 +5466,7 @@
         "rec_yds": 232.52,
         "rush_att": 96.605,
         "rush_tds": 2.1519,
-        "rush_yds": 467.8767
+        "rush_yds": 469.21
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5481,7 +5481,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 89.4997,
+      "default_scoring_points": 89.633,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5538,7 +5538,7 @@
         "rec_yds": 6.335,
         "rush_att": 7.04,
         "rush_tds": 0.035,
-        "rush_yds": 26.495
+        "rush_yds": 26.995
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5553,7 +5553,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 3.673,
+      "default_scoring_points": 3.723,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -5641,12 +5641,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 8.1167,
+        "rec": 8.45,
         "rec_tds": 0.2238,
-        "rec_yds": 43.34,
+        "rec_yds": 43.6733,
         "rush_att": 86.93,
         "rush_tds": 3.6529,
-        "rush_yds": 523.7067
+        "rush_yds": 524.7067
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5661,7 +5661,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 79.9647,
+      "default_scoring_points": 80.098,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5677,12 +5677,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 40.6633,
+        "rec": 40.33,
         "rec_tds": 2.2922,
         "rec_yds": 352.5367,
         "rush_att": 122.53,
         "rush_tds": 6.8478,
-        "rush_yds": 952.5133
+        "rush_yds": 954.5133
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5697,7 +5697,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 184.345,
+      "default_scoring_points": 184.545,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5715,7 +5715,7 @@
         "pass_yds": 0,
         "rec": 42.6933,
         "rec_tds": 2.7878,
-        "rec_yds": 382.1167,
+        "rec_yds": 382.45,
         "rush_att": 129.05,
         "rush_tds": 8.8722,
         "rush_yds": 941.16
@@ -5733,7 +5733,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 201.2877,
+      "default_scoring_points": 201.321,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -5885,8 +5885,8 @@
         "rec_tds": 0.421,
         "rec_yds": 80.69,
         "rush_att": 83.095,
-        "rush_tds": 3.5424,
-        "rush_yds": 382.32
+        "rush_tds": 3.209,
+        "rush_yds": 382.9867
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -5901,7 +5901,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 70.081,
+      "default_scoring_points": 68.1477,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -6030,7 +6030,7 @@
         "rec_yds": 51.7033,
         "rush_att": 27.285,
         "rush_tds": 0.7605,
-        "rush_yds": 181.5767
+        "rush_yds": 182.2433
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6045,7 +6045,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 27.888,
+      "default_scoring_points": 27.9547,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -6099,10 +6099,10 @@
         "pass_yds": 0,
         "rec": 42.2533,
         "rec_tds": 2.1305,
-        "rec_yds": 278.83,
+        "rec_yds": 278.4967,
         "rush_att": 91.865,
         "rush_tds": 4.2362,
-        "rush_yds": 613.45
+        "rush_yds": 614.45
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6117,7 +6117,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 126.428,
+      "default_scoring_points": 126.4947,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -6133,7 +6133,7 @@
         "rec_yds": 6,
         "rush_att": 11,
         "rush_tds": 0,
-        "rush_yds": 52
+        "rush_yds": 53
       },
       "stat_source_counts": {
         "rec": 1,
@@ -6143,7 +6143,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 5.8,
+      "default_scoring_points": 5.9,
       "source_count": 1,
       "sources": "CBS"
     },
@@ -6234,9 +6234,9 @@
         "rec": 1.97,
         "rec_tds": 0.03,
         "rec_yds": 9.62,
-        "rush_att": 9.425,
+        "rush_att": 10.425,
         "rush_tds": 0.1,
-        "rush_yds": 44.085
+        "rush_yds": 54.585
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6251,7 +6251,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 6.1505,
+      "default_scoring_points": 7.2005,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -6416,7 +6416,7 @@
         "rec_yds": 15.5,
         "rush_att": 21.5,
         "rush_tds": 1,
-        "rush_yds": 71.5
+        "rush_yds": 72
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6431,7 +6431,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 14.7,
+      "default_scoring_points": 14.75,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -6483,12 +6483,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 12.3333,
+        "rec": 12,
         "rec_tds": 0.4444,
-        "rec_yds": 91.6667,
-        "rush_att": 44.425,
+        "rec_yds": 88.3333,
+        "rush_att": 41.425,
         "rush_tds": 1.8889,
-        "rush_yds": 288.6667
+        "rush_yds": 283.3333
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6503,7 +6503,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 52.0333,
+      "default_scoring_points": 51.1667,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -6519,12 +6519,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 25.01,
+        "rec": 23.6767,
         "rec_tds": 1.3526,
-        "rec_yds": 196.51,
-        "rush_att": 130.42,
-        "rush_tds": 5.1574,
-        "rush_yds": 727.7533
+        "rec_yds": 188.8433,
+        "rush_att": 118.92,
+        "rush_tds": 4.824,
+        "rush_yds": 699.42
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6539,7 +6539,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 130.4863,
+      "default_scoring_points": 124.8863,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -6956,7 +6956,7 @@
         "rec_yds": 60.325,
         "rush_att": 27.11,
         "rush_tds": 0.705,
-        "rush_yds": 103.655
+        "rush_yds": 104.155
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -6971,7 +6971,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 22.818,
+      "default_scoring_points": 22.868,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -7025,10 +7025,10 @@
         "pass_yds": 0,
         "rec": 5.51,
         "rec_tds": 0.525,
-        "rec_yds": 40.68,
+        "rec_yds": 41.18,
         "rush_att": 27.19,
         "rush_tds": 0.675,
-        "rush_yds": 113.15
+        "rush_yds": 114.65
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -7043,7 +7043,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 22.583,
+      "default_scoring_points": 22.783,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -7208,7 +7208,7 @@
         "rec_yds": 200.43,
         "rush_att": 110.31,
         "rush_tds": 5.5484,
-        "rush_yds": 726.3733
+        "rush_yds": 729.04
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -7223,7 +7223,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 132.5603,
+      "default_scoring_points": 132.827,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -7316,7 +7316,7 @@
         "rec_yds": 6.655,
         "rush_att": 28.24,
         "rush_tds": 0.61,
-        "rush_yds": 111.735
+        "rush_yds": 111.235
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -7331,7 +7331,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 14.029,
+      "default_scoring_points": 13.979,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -7421,7 +7421,7 @@
         "pass_yds": 0,
         "rec": 17.46,
         "rec_tds": 1.2474,
-        "rec_yds": 149.3267,
+        "rec_yds": 149.66,
         "rush_att": 86.895,
         "rush_tds": 4.1293,
         "rush_yds": 585.9433
@@ -7439,7 +7439,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 105.787,
+      "default_scoring_points": 105.8203,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -7918,7 +7918,7 @@
         "rec_yds": 65.11,
         "rush_att": 78.25,
         "rush_tds": 3.8248,
-        "rush_yds": 471.6433
+        "rush_yds": 471.31
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -7933,7 +7933,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 78.1953,
+      "default_scoring_points": 78.162,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -8122,9 +8122,9 @@
         "rec": 17.3133,
         "rec_tds": 0.856,
         "rec_yds": 130.8867,
-        "rush_att": 53.12,
+        "rush_att": 52.12,
         "rush_tds": 2.6573,
-        "rush_yds": 495.0433
+        "rush_yds": 494.71
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -8139,7 +8139,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 83.673,
+      "default_scoring_points": 83.6397,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -8158,9 +8158,9 @@
         "rec": 11.4133,
         "rec_tds": 0.3575,
         "rec_yds": 91.69,
-        "rush_att": 57.125,
+        "rush_att": 57.625,
         "rush_tds": 3.2559,
-        "rush_yds": 500.1867
+        "rush_yds": 500.8533
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -8175,7 +8175,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 78.8677,
+      "default_scoring_points": 78.9343,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -8193,10 +8193,10 @@
         "pass_yds": 0,
         "rec": 11.6667,
         "rec_tds": 0.98,
-        "rec_yds": 122.1233,
-        "rush_att": 46.185,
+        "rec_yds": 121.79,
+        "rush_att": 45.685,
         "rush_tds": 1.7467,
-        "rush_yds": 226.5467
+        "rush_yds": 225.2133
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -8211,7 +8211,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 51.227,
+      "default_scoring_points": 51.0603,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -8469,7 +8469,7 @@
         "pass_yds": 0,
         "rec": 3.5633,
         "rec_tds": 0.0929,
-        "rec_yds": 18.8033,
+        "rec_yds": 18.47,
         "rush_att": 52.275,
         "rush_tds": 2.3805,
         "rush_yds": 325.85
@@ -8487,7 +8487,7 @@
         "rush_tds": 3,
         "rush_yds": 3
       },
-      "default_scoring_points": 48.3053,
+      "default_scoring_points": 48.272,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -8832,7 +8832,7 @@
         "rec_yds": 4.5,
         "rush_att": 5.5,
         "rush_tds": 0,
-        "rush_yds": 22
+        "rush_yds": 22.5
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -8847,7 +8847,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 2.65,
+      "default_scoring_points": 2.7,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -8863,7 +8863,7 @@
         "rec_yds": 8,
         "rush_att": 12,
         "rush_tds": 0,
-        "rush_yds": 52
+        "rush_yds": 51
       },
       "stat_source_counts": {
         "rec": 1,
@@ -8873,7 +8873,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 6,
+      "default_scoring_points": 5.9,
       "source_count": 1,
       "sources": "CBS"
     },
@@ -9131,9 +9131,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 32.1433,
+        "rec": 31.4767,
         "rec_tds": 1.9267,
-        "rec_yds": 315,
+        "rec_yds": 306.3333,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -9151,7 +9151,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 43.06,
+      "default_scoring_points": 42.1933,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -9167,9 +9167,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 40.14,
+        "rec": 39.8067,
         "rec_tds": 4.8433,
-        "rec_yds": 604.78,
+        "rec_yds": 597.4467,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -9187,7 +9187,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 89.538,
+      "default_scoring_points": 88.8047,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -9277,7 +9277,7 @@
         "pass_yds": 0,
         "rec": 46.3167,
         "rec_tds": 3.7433,
-        "rec_yds": 542.29,
+        "rec_yds": 541.6233,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -9295,7 +9295,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 76.7223,
+      "default_scoring_points": 76.6557,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -9439,12 +9439,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 39.66,
-        "rec_tds": 3.4867,
-        "rec_yds": 437.22,
+        "rec": 38.3267,
+        "rec_tds": 3.1533,
+        "rec_yds": 422.5533,
         "rush_att": 1.98,
         "rush_tds": 0.06,
-        "rush_yds": 12.145
+        "rush_yds": 10.645
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -9459,7 +9459,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 65.6917,
+      "default_scoring_points": 62.125,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -9475,7 +9475,7 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 24.0767,
+        "rec": 23.7433,
         "rec_tds": 1.89,
         "rec_yds": 300.66,
         "rush_att": 0,
@@ -9693,7 +9693,7 @@
         "pass_yds": 0,
         "rec": 35.4133,
         "rec_tds": 4.0033,
-        "rec_yds": 470.1767,
+        "rec_yds": 470.51,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -9711,7 +9711,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 71.0377,
+      "default_scoring_points": 71.071,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10123,12 +10123,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 35.4733,
+        "rec": 35.14,
         "rec_tds": 2.8033,
-        "rec_yds": 455.1267,
+        "rec_yds": 450.1267,
         "rush_att": 9.06,
         "rush_tds": 0.55,
-        "rush_yds": 66.505
+        "rush_yds": 67.005
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -10143,7 +10143,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 67.9663,
+      "default_scoring_points": 67.4997,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10159,12 +10159,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 4.95,
-        "rec_tds": 0.48,
-        "rec_yds": 101.43,
-        "rush_att": 0,
+        "rec": 5.475,
+        "rec_tds": 0.74,
+        "rec_yds": 108.715,
+        "rush_att": 0.5,
         "rush_tds": 0,
-        "rush_yds": 0
+        "rush_yds": 4
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -10172,16 +10172,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 1,
-        "rec_tds": 1,
-        "rec_yds": 1,
-        "rush_att": 1,
-        "rush_tds": 1,
-        "rush_yds": 1
+        "rec": 2,
+        "rec_tds": 2,
+        "rec_yds": 2,
+        "rush_att": 2,
+        "rush_tds": 2,
+        "rush_yds": 2
       },
-      "default_scoring_points": 13.023,
-      "source_count": 1,
-      "sources": "FanDuel"
+      "default_scoring_points": 15.7115,
+      "source_count": 2,
+      "sources": ["CBS", "FanDuel"]
     },
     {
       "name": "Tom Kennedy",
@@ -10269,7 +10269,7 @@
         "pass_yds": 0,
         "rec": 63.7167,
         "rec_tds": 5.3333,
-        "rec_yds": 801.83,
+        "rec_yds": 802.1633,
         "rush_att": 1.145,
         "rush_tds": 0.03,
         "rush_yds": 4.43
@@ -10287,7 +10287,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 112.5983,
+      "default_scoring_points": 112.6317,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10375,9 +10375,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 67,
+        "rec": 67.3333,
         "rec_tds": 5.84,
-        "rec_yds": 860.3633,
+        "rec_yds": 862.6967,
         "rush_att": 0.5,
         "rush_tds": 0,
         "rush_yds": -1
@@ -10395,7 +10395,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 121.0097,
+      "default_scoring_points": 121.243,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10439,7 +10439,7 @@
         "pass_yds": 0,
         "rec": 42.16,
         "rec_tds": 2.74,
-        "rec_yds": 430.8167,
+        "rec_yds": 431.15,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -10457,7 +10457,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 59.5217,
+      "default_scoring_points": 59.555,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10545,9 +10545,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 23.0433,
-        "rec_tds": 2.0333,
-        "rec_yds": 271.82,
+        "rec": 29.565,
+        "rec_tds": 2.55,
+        "rec_yds": 347.73,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -10558,16 +10558,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 3,
-        "rec_tds": 3,
-        "rec_yds": 3,
-        "rush_att": 2,
-        "rush_tds": 2,
-        "rush_yds": 2
+        "rec": 2,
+        "rec_tds": 2,
+        "rec_yds": 2,
+        "rush_att": 1,
+        "rush_tds": 1,
+        "rush_yds": 1
       },
-      "default_scoring_points": 39.382,
-      "source_count": 3,
-      "sources": ["CBS", "FanDuel", "WalterFootball"]
+      "default_scoring_points": 50.073,
+      "source_count": 2,
+      "sources": ["FanDuel", "WalterFootball"]
     },
     {
       "name": "Darnell Mooney",
@@ -10604,6 +10604,32 @@
       "default_scoring_points": 45.579,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
+    },
+    {
+      "name": "Quez Watkins",
+      "position": "WR",
+      "gsis_id": null,
+      "sleeper_id": null,
+      "espn_id": null,
+      "consensus_stats": {
+        "rec": 9,
+        "rec_tds": 1,
+        "rec_yds": 118,
+        "rush_att": 1,
+        "rush_tds": 0,
+        "rush_yds": 3
+      },
+      "stat_source_counts": {
+        "rec": 1,
+        "rec_tds": 1,
+        "rec_yds": 1,
+        "rush_att": 1,
+        "rush_tds": 1,
+        "rush_yds": 1
+      },
+      "default_scoring_points": 18.1,
+      "source_count": 1,
+      "sources": "CBS"
     },
     {
       "name": "Ja'Marr Chase",
@@ -10763,7 +10789,7 @@
         "pass_yds": 0,
         "rec": 70.7367,
         "rec_tds": 6.3467,
-        "rec_yds": 826.0367,
+        "rec_yds": 826.37,
         "rush_att": 2.145,
         "rush_tds": 0.075,
         "rush_yds": 10.775
@@ -10781,7 +10807,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 121.702,
+      "default_scoring_points": 121.7353,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10835,7 +10861,7 @@
         "pass_yds": 0,
         "rec": 52.7033,
         "rec_tds": 5.6133,
-        "rec_yds": 796.7,
+        "rec_yds": 797.0333,
         "rush_att": 1.32,
         "rush_tds": 0.05,
         "rush_yds": 6.805
@@ -10853,7 +10879,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 114.0037,
+      "default_scoring_points": 114.037,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -10978,7 +11004,7 @@
         "pass_tds": 0,
         "pass_yds": 0,
         "rec": 11.875,
-        "rec_tds": 1.355,
+        "rec_tds": 0.855,
         "rec_yds": 157.005,
         "rush_att": 0.5,
         "rush_tds": 0,
@@ -10997,7 +11023,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 23.9805,
+      "default_scoring_points": 20.9805,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -11123,7 +11149,7 @@
         "pass_yds": 0,
         "rec": 53.5267,
         "rec_tds": 4.67,
-        "rec_yds": 786.2833,
+        "rec_yds": 785.95,
         "rush_att": 2.255,
         "rush_tds": 0.1,
         "rush_yds": 9.68
@@ -11141,7 +11167,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 107.6937,
+      "default_scoring_points": 107.6603,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -11231,7 +11257,7 @@
         "pass_yds": 0,
         "rec": 54.2167,
         "rec_tds": 4.16,
-        "rec_yds": 704.97,
+        "rec_yds": 705.3033,
         "rush_att": 0.8,
         "rush_tds": 0.04,
         "rush_yds": 4.215
@@ -11249,7 +11275,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 95.898,
+      "default_scoring_points": 95.9313,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -11267,7 +11293,7 @@
         "pass_yds": 0,
         "rec": 9.765,
         "rec_tds": 0.885,
-        "rec_yds": 174.895,
+        "rec_yds": 174.395,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -11285,7 +11311,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 22.8495,
+      "default_scoring_points": 22.7995,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -11373,9 +11399,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 10.16,
-        "rec_tds": 0.64,
-        "rec_yds": 99.77,
+        "rec": 5.32,
+        "rec_tds": 0.28,
+        "rec_yds": 52.54,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -11386,16 +11412,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 2,
-        "rec_tds": 2,
-        "rec_yds": 2,
-        "rush_att": 2,
-        "rush_tds": 2,
-        "rush_yds": 2
+        "rec": 1,
+        "rec_tds": 1,
+        "rec_yds": 1,
+        "rush_att": 1,
+        "rush_tds": 1,
+        "rush_yds": 1
       },
-      "default_scoring_points": 13.817,
-      "source_count": 2,
-      "sources": ["CBS", "FanDuel"]
+      "default_scoring_points": 6.934,
+      "source_count": 1,
+      "sources": "FanDuel"
     },
     {
       "name": "Khalil Shakir",
@@ -11447,7 +11473,7 @@
         "pass_yds": 0,
         "rec": 44.6233,
         "rec_tds": 5.1667,
-        "rec_yds": 694.5833,
+        "rec_yds": 694.9167,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -11465,7 +11491,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 100.4917,
+      "default_scoring_points": 100.525,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -11769,9 +11795,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 44.4733,
+        "rec": 44.8067,
         "rec_tds": 5.8167,
-        "rec_yds": 748.7633,
+        "rec_yds": 749.0967,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 1
@@ -11789,7 +11815,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 108.843,
+      "default_scoring_points": 108.8763,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -12023,7 +12049,7 @@
         "pass_yds": 0,
         "rec": 27.3333,
         "rec_tds": 3,
-        "rec_yds": 397.3333,
+        "rec_yds": 398,
         "rush_att": 0.5,
         "rush_tds": 0,
         "rush_yds": 5
@@ -12041,7 +12067,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 58.0667,
+      "default_scoring_points": 58.1333,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -12095,7 +12121,7 @@
         "pass_yds": 0,
         "rec": 32.8533,
         "rec_tds": 3.71,
-        "rec_yds": 457.47,
+        "rec_yds": 458.1367,
         "rush_att": 1,
         "rush_tds": 0,
         "rush_yds": 2.5
@@ -12113,7 +12139,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 68.1737,
+      "default_scoring_points": 68.2403,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -12979,7 +13005,7 @@
         "pass_yds": 0,
         "rec": 38.4833,
         "rec_tds": 4.0533,
-        "rec_yds": 555.69,
+        "rec_yds": 556.0233,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -12997,7 +13023,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 79.9223,
+      "default_scoring_points": 79.9557,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -13287,7 +13313,7 @@
         "pass_yds": 0,
         "rec": 46.8833,
         "rec_tds": 4.4367,
-        "rec_yds": 587.0767,
+        "rec_yds": 588.0767,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -13305,7 +13331,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 85.3277,
+      "default_scoring_points": 85.4277,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -13321,12 +13347,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 24.9633,
+        "rec": 24.63,
         "rec_tds": 2.2133,
-        "rec_yds": 327.35,
-        "rush_att": 1,
+        "rec_yds": 320.35,
+        "rush_att": 0.5,
         "rush_tds": 0,
-        "rush_yds": 7
+        "rush_yds": 6
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -13341,7 +13367,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 46.4817,
+      "default_scoring_points": 45.715,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -13537,12 +13563,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 12.87,
-        "rec_tds": 0.995,
-        "rec_yds": 142.565,
-        "rush_att": 0.5,
+        "rec": 12.74,
+        "rec_tds": 0.99,
+        "rec_yds": 138.13,
+        "rush_att": 0,
         "rush_tds": 0,
-        "rush_yds": 2
+        "rush_yds": 0
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -13550,16 +13576,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 2,
-        "rec_tds": 2,
-        "rec_yds": 2,
-        "rush_att": 2,
-        "rush_tds": 2,
-        "rush_yds": 2
+        "rec": 1,
+        "rec_tds": 1,
+        "rec_yds": 1,
+        "rush_att": 1,
+        "rush_tds": 1,
+        "rush_yds": 1
       },
-      "default_scoring_points": 20.4265,
-      "source_count": 2,
-      "sources": ["CBS", "FanDuel"]
+      "default_scoring_points": 19.753,
+      "source_count": 1,
+      "sources": "FanDuel"
     },
     {
       "name": "Jacob Cowing",
@@ -13825,9 +13851,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 43.42,
+        "rec": 42.7533,
         "rec_tds": 3.46,
-        "rec_yds": 507.4133,
+        "rec_yds": 506.7467,
         "rush_att": 0.5,
         "rush_tds": 0,
         "rush_yds": 0
@@ -13845,7 +13871,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 70.5013,
+      "default_scoring_points": 71.4347,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14007,7 +14033,7 @@
         "pass_yds": 0,
         "rec": 52.6067,
         "rec_tds": 4.2,
-        "rec_yds": 679.95,
+        "rec_yds": 680.2833,
         "rush_att": 4.555,
         "rush_tds": 0.135,
         "rush_yds": 18.345
@@ -14025,7 +14051,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 93.958,
+      "default_scoring_points": 93.9913,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14041,9 +14067,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 47.2567,
+        "rec": 45.9233,
         "rec_tds": 3.92,
-        "rec_yds": 656.9867,
+        "rec_yds": 637.6533,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -14061,7 +14087,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 88.2187,
+      "default_scoring_points": 87.2853,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14079,7 +14105,7 @@
         "pass_yds": 0,
         "rec": 29.8333,
         "rec_tds": 2.22,
-        "rec_yds": 394.0133,
+        "rec_yds": 395.0133,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -14097,7 +14123,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 52.7547,
+      "default_scoring_points": 52.8547,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14187,7 +14213,7 @@
         "pass_yds": 0,
         "rec": 43.16,
         "rec_tds": 3.3767,
-        "rec_yds": 594.0267,
+        "rec_yds": 594.36,
         "rush_att": 1.265,
         "rush_tds": 0.03,
         "rush_yds": 7.505
@@ -14205,7 +14231,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 80.283,
+      "default_scoring_points": 80.3163,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14329,12 +14355,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 7.235,
+        "rec": 6.235,
         "rec_tds": 1.005,
-        "rec_yds": 118.705,
-        "rush_att": 4.425,
+        "rec_yds": 104.205,
+        "rush_att": 3.925,
         "rush_tds": 0.155,
-        "rush_yds": 22.845
+        "rush_yds": 20.845
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -14349,7 +14375,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 21.115,
+      "default_scoring_points": 19.465,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -14401,12 +14427,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 41.4467,
+        "rec": 40.1133,
         "rec_tds": 5.09,
-        "rec_yds": 602.26,
+        "rec_yds": 590.26,
         "rush_att": 2.96,
-        "rush_tds": 0.605,
-        "rush_yds": 14.725
+        "rush_tds": 0.105,
+        "rush_yds": 13.725
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -14421,7 +14447,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 94.1677,
+      "default_scoring_points": 90.901,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -14889,12 +14915,12 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 5.12,
-        "rec_tds": 0.23,
-        "rec_yds": 76.09,
+        "rec": 8.06,
+        "rec_tds": 0.615,
+        "rec_yds": 136.045,
         "rush_att": 0,
         "rush_tds": 0,
-        "rush_yds": 0
+        "rush_yds": 0.5
       },
       "stat_source_counts": {
         "pass_att": 1,
@@ -14902,16 +14928,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 1,
-        "rec_tds": 1,
-        "rec_yds": 1,
-        "rush_att": 1,
-        "rush_tds": 1,
-        "rush_yds": 1
+        "rec": 2,
+        "rec_tds": 2,
+        "rec_yds": 2,
+        "rush_att": 2,
+        "rush_tds": 2,
+        "rush_yds": 2
       },
-      "default_scoring_points": 8.989,
-      "source_count": 1,
-      "sources": "FanDuel"
+      "default_scoring_points": 17.3445,
+      "source_count": 2,
+      "sources": ["CBS", "FanDuel"]
     },
     {
       "name": "KeAndre Lambert-Smith",
@@ -15322,7 +15348,7 @@
         "pass_tds": 0,
         "pass_yds": 0,
         "rec": 5.965,
-        "rec_tds": 0.68,
+        "rec_tds": 1.18,
         "rec_yds": 90.28,
         "rush_att": 0,
         "rush_tds": 0,
@@ -15341,7 +15367,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 13.108,
+      "default_scoring_points": 16.108,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -15573,9 +15599,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 33.2867,
+        "rec": 33.62,
         "rec_tds": 2,
-        "rec_yds": 403.7433,
+        "rec_yds": 404.0767,
         "rush_att": 0.5,
         "rush_tds": 0,
         "rush_yds": 2
@@ -15593,7 +15619,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 51.5077,
+      "default_scoring_points": 51.541,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -16043,7 +16069,7 @@
         "pass_yds": 0,
         "rec": 28.5633,
         "rec_tds": 2.72,
-        "rec_yds": 416.9467,
+        "rec_yds": 416.6133,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -16061,7 +16087,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 58.0147,
+      "default_scoring_points": 57.9813,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -16257,9 +16283,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 10.69,
-        "rec_tds": 1.46,
-        "rec_yds": 139.87,
+        "rec": 9.69,
+        "rec_tds": 0.96,
+        "rec_yds": 127.37,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -16277,7 +16303,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 22.797,
+      "default_scoring_points": 18.547,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -16584,7 +16610,7 @@
         "rec": 12.91,
         "rec_tds": 0.5,
         "rec_yds": 151.45,
-        "rush_att": 0.5,
+        "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 1
       },
@@ -16691,7 +16717,7 @@
         "pass_yds": 0,
         "rec": 32.76,
         "rec_tds": 2.2433,
-        "rec_yds": 459.6367,
+        "rec_yds": 459.97,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0.5
@@ -16709,7 +16735,7 @@
         "rush_tds": 2,
         "rush_yds": 2
       },
-      "default_scoring_points": 59.457,
+      "default_scoring_points": 59.4903,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -17265,9 +17291,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 30.6367,
-        "rec_tds": 3.2133,
-        "rec_yds": 353.5933,
+        "rec": 29.6367,
+        "rec_tds": 2.88,
+        "rec_yds": 340.9267,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -17285,7 +17311,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 54.6393,
+      "default_scoring_points": 51.3727,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -17483,7 +17509,7 @@
         "pass_yds": 0,
         "rec": 27.09,
         "rec_tds": 2.5633,
-        "rec_yds": 274.78,
+        "rec_yds": 275.1133,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -17501,7 +17527,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 42.858,
+      "default_scoring_points": 42.8913,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -17589,9 +17615,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 37.7733,
+        "rec": 37.44,
         "rec_tds": 3.9767,
-        "rec_yds": 472.0467,
+        "rec_yds": 465.7133,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -17609,7 +17635,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 71.0647,
+      "default_scoring_points": 70.4313,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -17915,7 +17941,7 @@
         "pass_yds": 0,
         "rec": 36.33,
         "rec_tds": 2.8467,
-        "rec_yds": 372.7967,
+        "rec_yds": 373.13,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -17933,7 +17959,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 54.3597,
+      "default_scoring_points": 54.393,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -18059,7 +18085,7 @@
         "pass_yds": 0,
         "rec": 45.4667,
         "rec_tds": 4.2533,
-        "rec_yds": 471.73,
+        "rec_yds": 473.0633,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -18077,7 +18103,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 72.693,
+      "default_scoring_points": 72.8263,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -18511,7 +18537,7 @@
         "pass_yds": 0,
         "rec": 39.55,
         "rec_tds": 3.0267,
-        "rec_yds": 415.64,
+        "rec_yds": 415.3067,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -18529,7 +18555,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 59.724,
+      "default_scoring_points": 59.6907,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -18617,9 +18643,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 14.2,
+        "rec": 13.2,
         "rec_tds": 1.035,
-        "rec_yds": 132.26,
+        "rec_yds": 119.76,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -18637,7 +18663,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 19.436,
+      "default_scoring_points": 18.186,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -18905,7 +18931,7 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 63.9567,
+        "rec": 63.6233,
         "rec_tds": 4.2433,
         "rec_yds": 613.3633,
         "rush_att": 0,
@@ -18943,7 +18969,7 @@
         "pass_yds": 0,
         "rec": 27.9567,
         "rec_tds": 2.42,
-        "rec_yds": 297.2533,
+        "rec_yds": 297.5867,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -18961,7 +18987,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 43.2453,
+      "default_scoring_points": 43.2787,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -19085,7 +19111,7 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 33.3567,
+        "rec": 33.69,
         "rec_tds": 3.3767,
         "rec_yds": 320.8433,
         "rush_att": 0,
@@ -19157,9 +19183,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 34.1133,
+        "rec": 33.1133,
         "rec_tds": 2.4567,
-        "rec_yds": 343.0967,
+        "rec_yds": 335.0967,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -19177,7 +19203,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 49.0497,
+      "default_scoring_points": 48.2497,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -19303,7 +19329,7 @@
         "pass_yds": 0,
         "rec": 26.22,
         "rec_tds": 1.825,
-        "rec_yds": 271.34,
+        "rec_yds": 270.84,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -19321,7 +19347,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 36.584,
+      "default_scoring_points": 36.534,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -19337,9 +19363,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 6.39,
-        "rec_tds": 0.51,
-        "rec_yds": 72.64,
+        "rec": 4.695,
+        "rec_tds": 0.255,
+        "rec_yds": 51.82,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -19350,16 +19376,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 1,
-        "rec_tds": 1,
-        "rec_yds": 1,
+        "rec": 2,
+        "rec_tds": 2,
+        "rec_yds": 2,
         "rush_att": 1,
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 10.324,
-      "source_count": 1,
-      "sources": "FanDuel"
+      "default_scoring_points": 6.712,
+      "source_count": 2,
+      "sources": ["CBS", "FanDuel"]
     },
     {
       "name": "James Mitchell",
@@ -19789,9 +19815,9 @@
         "pass_int": 0,
         "pass_tds": 0,
         "pass_yds": 0,
-        "rec": 2.135,
-        "rec_tds": 0.565,
-        "rec_yds": 19.93,
+        "rec": 1.27,
+        "rec_tds": 0.13,
+        "rec_yds": 11.86,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -19802,16 +19828,16 @@
         "pass_int": 1,
         "pass_tds": 1,
         "pass_yds": 1,
-        "rec": 2,
-        "rec_tds": 2,
-        "rec_yds": 2,
+        "rec": 1,
+        "rec_tds": 1,
+        "rec_yds": 1,
         "rush_att": 1,
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 5.383,
-      "source_count": 2,
-      "sources": ["CBS", "FanDuel"]
+      "default_scoring_points": 1.966,
+      "source_count": 1,
+      "sources": "FanDuel"
     },
     {
       "name": "Davis Allen",
@@ -20151,7 +20177,7 @@
         "pass_yds": 0,
         "rec": 5.225,
         "rec_tds": 1.26,
-        "rec_yds": 40.39,
+        "rec_yds": 40.89,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -20169,7 +20195,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 11.599,
+      "default_scoring_points": 11.649,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -20259,7 +20285,7 @@
         "pass_yds": 0,
         "rec": 2,
         "rec_tds": 0,
-        "rec_yds": 20,
+        "rec_yds": 17.5,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -20277,7 +20303,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 2,
+      "default_scoring_points": 1.75,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -20747,7 +20773,7 @@
         "pass_yds": 0,
         "rec": 19.6267,
         "rec_tds": 1.7233,
-        "rec_yds": 226.11,
+        "rec_yds": 226.7767,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -20765,7 +20791,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 32.951,
+      "default_scoring_points": 33.0177,
       "source_count": 3,
       "sources": ["CBS", "FanDuel", "WalterFootball"]
     },
@@ -21034,8 +21060,8 @@
         "pass_tds": 0,
         "pass_yds": 0,
         "rec": 6.41,
-        "rec_tds": 0.28,
-        "rec_yds": 64.645,
+        "rec_tds": 0.78,
+        "rec_yds": 60.145,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -21053,7 +21079,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 8.1445,
+      "default_scoring_points": 10.6945,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22083,7 +22109,7 @@
         "pass_yds": 0,
         "rec": 1.5,
         "rec_tds": 0,
-        "rec_yds": 17.5,
+        "rec_yds": 20.5,
         "rush_att": 0,
         "rush_tds": 0,
         "rush_yds": 0
@@ -22101,7 +22127,7 @@
         "rush_tds": 1,
         "rush_yds": 1
       },
-      "default_scoring_points": 1.75,
+      "default_scoring_points": 2.05,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22294,10 +22320,10 @@
       "consensus_stats": {
         "dst_fum_rec": 5,
         "dst_int": 4.945,
-        "dst_pts_allowed": 133.25,
+        "dst_pts_allowed": 132.75,
         "dst_safety": 0,
         "dst_td": 1.23,
-        "dst_yds_allowed": 2116.3
+        "dst_yds_allowed": 2115.3
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22346,10 +22372,10 @@
       "consensus_stats": {
         "dst_fum_rec": 5,
         "dst_int": 4.345,
-        "dst_pts_allowed": 180.1,
+        "dst_pts_allowed": 180.6,
         "dst_safety": 0,
         "dst_td": 0.945,
-        "dst_yds_allowed": 2297.05
+        "dst_yds_allowed": 2297.55
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22359,7 +22385,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 36.485,
+      "default_scoring_points": 36.435,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22427,7 +22453,7 @@
         "dst_pts_allowed": 138.15,
         "dst_safety": 0,
         "dst_td": 1.225,
-        "dst_yds_allowed": 2160.55
+        "dst_yds_allowed": 2164.05
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22450,7 +22476,7 @@
       "consensus_stats": {
         "dst_fum_rec": 4,
         "dst_int": 5.48,
-        "dst_pts_allowed": 148.55,
+        "dst_pts_allowed": 149.05,
         "dst_safety": 0,
         "dst_td": 1.125,
         "dst_yds_allowed": 2105.7
@@ -22463,7 +22489,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 39.87,
+      "default_scoring_points": 39.82,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22476,10 +22502,10 @@
       "consensus_stats": {
         "dst_fum_rec": 3,
         "dst_int": 4.405,
-        "dst_pts_allowed": 178.1,
+        "dst_pts_allowed": 177.1,
         "dst_safety": 0,
         "dst_td": 0.905,
-        "dst_yds_allowed": 2256.95
+        "dst_yds_allowed": 2252.45
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22504,8 +22530,8 @@
         "dst_int": 4.975,
         "dst_pts_allowed": 141.45,
         "dst_safety": 0,
-        "dst_td": 1.245,
-        "dst_yds_allowed": 2197.25
+        "dst_td": 1.195,
+        "dst_yds_allowed": 2198.75
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22515,7 +22541,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 31.26,
+      "default_scoring_points": 30.96,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22528,10 +22554,10 @@
       "consensus_stats": {
         "dst_fum_rec": 6,
         "dst_int": 4.075,
-        "dst_pts_allowed": 141.1,
+        "dst_pts_allowed": 141.6,
         "dst_safety": 0,
-        "dst_td": 1.12,
-        "dst_yds_allowed": 2021.7
+        "dst_td": 1.07,
+        "dst_yds_allowed": 2027.2
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22541,7 +22567,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 38.435,
+      "default_scoring_points": 38.185,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22557,7 +22583,7 @@
         "dst_pts_allowed": 124.95,
         "dst_safety": 0,
         "dst_td": 1.24,
-        "dst_yds_allowed": 1968.35
+        "dst_yds_allowed": 1969.35
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22635,7 +22661,7 @@
         "dst_pts_allowed": 153.8,
         "dst_safety": 0,
         "dst_td": 1.01,
-        "dst_yds_allowed": 1994.05
+        "dst_yds_allowed": 1995.05
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22645,7 +22671,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 37.665,
+      "default_scoring_points": 37.765,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22658,10 +22684,10 @@
       "consensus_stats": {
         "dst_fum_rec": 4,
         "dst_int": 4.8,
-        "dst_pts_allowed": 134.3,
+        "dst_pts_allowed": 134.8,
         "dst_safety": 0,
         "dst_td": 1.2,
-        "dst_yds_allowed": 1885.1
+        "dst_yds_allowed": 1890.1
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22671,7 +22697,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 38.045,
+      "default_scoring_points": 37.945,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22687,7 +22713,7 @@
         "dst_pts_allowed": 159.35,
         "dst_safety": 0,
         "dst_td": 0.79,
-        "dst_yds_allowed": 2025.75
+        "dst_yds_allowed": 2026.25
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22697,7 +22723,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 28.055,
+      "default_scoring_points": 28.005,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22712,8 +22738,8 @@
         "dst_int": 4.72,
         "dst_pts_allowed": 159.55,
         "dst_safety": 0,
-        "dst_td": 1.075,
-        "dst_yds_allowed": 2193.45
+        "dst_td": 1.125,
+        "dst_yds_allowed": 2192.95
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22723,7 +22749,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 31.84,
+      "default_scoring_points": 32.14,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22775,7 +22801,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 25.73,
+      "default_scoring_points": 25.78,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22788,10 +22814,10 @@
       "consensus_stats": {
         "dst_fum_rec": 4,
         "dst_int": 5.065,
-        "dst_pts_allowed": 153.9,
+        "dst_pts_allowed": 154.4,
         "dst_safety": 0,
         "dst_td": 1.13,
-        "dst_yds_allowed": 2199.65
+        "dst_yds_allowed": 2201.65
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22801,7 +22827,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 33.315,
+      "default_scoring_points": 33.365,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22814,7 +22840,7 @@
       "consensus_stats": {
         "dst_fum_rec": 5,
         "dst_int": 4.945,
-        "dst_pts_allowed": 152.85,
+        "dst_pts_allowed": 152.35,
         "dst_safety": 0,
         "dst_td": 1.115,
         "dst_yds_allowed": 2318.05
@@ -22843,7 +22869,7 @@
         "dst_pts_allowed": 154.65,
         "dst_safety": 0,
         "dst_td": 1.1,
-        "dst_yds_allowed": 2089.25
+        "dst_yds_allowed": 2088.75
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22869,7 +22895,7 @@
         "dst_pts_allowed": 145.6,
         "dst_safety": 0,
         "dst_td": 1.095,
-        "dst_yds_allowed": 2172.8
+        "dst_yds_allowed": 2173.3
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22892,10 +22918,10 @@
       "consensus_stats": {
         "dst_fum_rec": 6,
         "dst_int": 4.785,
-        "dst_pts_allowed": 129,
+        "dst_pts_allowed": 128.5,
         "dst_safety": 0,
         "dst_td": 1.275,
-        "dst_yds_allowed": 2027.15
+        "dst_yds_allowed": 2032.65
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22916,12 +22942,12 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "dst_fum_rec": 7,
-        "dst_int": 5.895,
-        "dst_pts_allowed": 150.25,
+        "dst_fum_rec": 6,
+        "dst_int": 5.395,
+        "dst_pts_allowed": 141.25,
         "dst_safety": 0,
-        "dst_td": 1.36,
-        "dst_yds_allowed": 2270.45
+        "dst_td": 1.26,
+        "dst_yds_allowed": 2129.45
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22931,7 +22957,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 43.51,
+      "default_scoring_points": 39.81,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22944,10 +22970,10 @@
       "consensus_stats": {
         "dst_fum_rec": 4,
         "dst_int": 4.9,
-        "dst_pts_allowed": 155.9,
+        "dst_pts_allowed": 156.9,
         "dst_safety": 0,
         "dst_td": 1.05,
-        "dst_yds_allowed": 2079.3
+        "dst_yds_allowed": 2083.8
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22957,7 +22983,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 37.025,
+      "default_scoring_points": 37.075,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -22968,12 +22994,12 @@
       "sleeper_id": null,
       "espn_id": null,
       "consensus_stats": {
-        "dst_fum_rec": 6,
-        "dst_int": 5.405,
-        "dst_pts_allowed": 167.95,
+        "dst_fum_rec": 5,
+        "dst_int": 4.905,
+        "dst_pts_allowed": 153.95,
         "dst_safety": 0,
-        "dst_td": 1.155,
-        "dst_yds_allowed": 2283.65
+        "dst_td": 1.105,
+        "dst_yds_allowed": 2147.65
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -22983,7 +23009,7 @@
         "dst_td": 2,
         "dst_yds_allowed": 2
       },
-      "default_scoring_points": 39.42,
+      "default_scoring_points": 36.37,
       "source_count": 2,
       "sources": ["CBS", "FanDuel"]
     },
@@ -23025,7 +23051,7 @@
         "dst_pts_allowed": 161.25,
         "dst_safety": 0,
         "dst_td": 1.025,
-        "dst_yds_allowed": 2077.5
+        "dst_yds_allowed": 2083
       },
       "stat_source_counts": {
         "dst_fum_rec": 1,
@@ -23100,7 +23126,7 @@
       "consensus_stats": {
         "dst_fum_rec": 4,
         "dst_int": 4.375,
-        "dst_pts_allowed": 135.7,
+        "dst_pts_allowed": 135.2,
         "dst_safety": 0,
         "dst_td": 1.07,
         "dst_yds_allowed": 1884.15
