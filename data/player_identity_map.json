@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T00:00:40.988Z",
+  "generated_at": "2026-12-11T02:33:05.631Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4267,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -45610,7 +45610,7 @@
       "name": "Tanner Brown",
       "normalized_name": "tannerbrown",
       "position": "K",
-      "team": null,
+      "team": "NO",
       "sleeper_id": "11145",
       "espn_id": null,
       "gsis_id": null,
