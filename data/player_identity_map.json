@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T02:33:05.631Z",
+  "generated_at": "2026-12-13T01:06:15.493Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4267,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -9158,7 +9158,7 @@
       "sleeper_id": "13277",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -20054,7 +20054,7 @@
       "sleeper_id": "8205",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -32858,7 +32858,7 @@
       "sleeper_id": "11650",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -45578,7 +45578,7 @@
       "sleeper_id": "9225",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -49658,7 +49658,7 @@
       "sleeper_id": "11655",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
