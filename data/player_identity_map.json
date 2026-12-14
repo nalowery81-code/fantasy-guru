@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T01:06:15.493Z",
+  "generated_at": "2026-12-14T00:48:09.775Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4267,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -135,7 +135,7 @@
       "espn_id": "3042451",
       "gsis_id": null,
       "status": "Active",
-      "active": true
+      "active": false
     },
     {
       "canonical_player_id": "00-0032441",
@@ -18898,7 +18898,7 @@
       "name": "Gregory Desrosiers Jr.",
       "normalized_name": "gregorydesrosiersjr",
       "position": "RB",
-      "team": "NYG",
+      "team": null,
       "sleeper_id": "13603",
       "espn_id": null,
       "gsis_id": null,
@@ -46666,7 +46666,7 @@
       "name": "Theo Wease Jr.",
       "normalized_name": "theoweasejr",
       "position": "WR",
-      "team": "LAC",
+      "team": null,
       "sleeper_id": "12860",
       "espn_id": null,
       "gsis_id": null,
