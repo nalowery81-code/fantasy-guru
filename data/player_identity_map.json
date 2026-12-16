@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T06:32:21.685Z",
+  "generated_at": "2026-12-16T04:16:38.121Z",
   "source": "Sleeper master player endpoint",
-  "player_count": 4267,
+  "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
   "players": [
     {
@@ -3610,7 +3610,7 @@
       "name": "Ben Sauls",
       "normalized_name": "bensauls",
       "position": "K",
-      "team": null,
+      "team": "NYG",
       "sleeper_id": "13066",
       "espn_id": null,
       "gsis_id": null,
@@ -7579,14 +7579,14 @@
     },
     {
       "canonical_player_id": "00-0034418",
-      "name": "Cedrick Wilson",
-      "normalized_name": "cedrickwilson",
+      "name": "Cedrick Wilson Jr.",
+      "normalized_name": "cedrickwilsonjr",
       "position": "WR",
-      "team": null,
+      "team": "DET",
       "sleeper_id": "5113",
       "espn_id": "4036335",
       "gsis_id": "00-0034418",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -18206,7 +18206,7 @@
       "sleeper_id": "12700",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -19606,7 +19606,7 @@
       "name": "Ihmir Smith-Marsette",
       "normalized_name": "ihmirsmithmarsette",
       "position": "WR",
-      "team": "BAL",
+      "team": null,
       "sleeper_id": "7559",
       "espn_id": null,
       "gsis_id": null,
@@ -23170,7 +23170,7 @@
       "name": "Jason Brownlee",
       "normalized_name": "jasonbrownlee",
       "position": "WR",
-      "team": null,
+      "team": "LV",
       "sleeper_id": "11311",
       "espn_id": null,
       "gsis_id": null,
@@ -35494,7 +35494,7 @@
       "name": "Messiah Swinson",
       "normalized_name": "messiahswinson",
       "position": "TE",
-      "team": null,
+      "team": "CAR",
       "sleeper_id": "12154",
       "espn_id": null,
       "gsis_id": null,
@@ -44834,7 +44834,7 @@
       "sleeper_id": "6451",
       "espn_id": "3948283",
       "gsis_id": "00-0035039",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -46666,7 +46666,7 @@
       "name": "Theo Wease Jr.",
       "normalized_name": "theoweasejr",
       "position": "WR",
-      "team": null,
+      "team": "LAC",
       "sleeper_id": "12860",
       "espn_id": null,
       "gsis_id": null,
@@ -50346,6 +50346,18 @@
       "active": false
     },
     {
+      "canonical_player_id": "sleeper:1370",
+      "name": "William Campbell",
+      "normalized_name": "williamcampbell",
+      "position": "RB",
+      "team": null,
+      "sleeper_id": "1370",
+      "espn_id": "15969",
+      "gsis_id": null,
+      "status": "Inactive",
+      "active": false
+    },
+    {
       "canonical_player_id": "00-0033127",
       "name": "William Fuller",
       "normalized_name": "williamfuller",
@@ -50842,7 +50854,7 @@
       "name": "Zach Horton",
       "normalized_name": "zachhorton",
       "position": "TE",
-      "team": null,
+      "team": "LAR",
       "sleeper_id": "13110",
       "espn_id": null,
       "gsis_id": null,
