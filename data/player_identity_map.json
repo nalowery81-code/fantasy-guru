@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T19:25:24.181Z",
+  "generated_at": "2026-12-17T15:46:18.111Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -45598,7 +45598,7 @@
       "name": "Tanner Arkin",
       "normalized_name": "tannerarkin",
       "position": "TE",
-      "team": "NE",
+      "team": "GB",
       "sleeper_id": "13827",
       "espn_id": null,
       "gsis_id": null,
@@ -47654,7 +47654,7 @@
       "sleeper_id": "6012",
       "espn_id": "4037457",
       "gsis_id": "00-0035594",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -48782,7 +48782,7 @@
       "sleeper_id": "9484",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
