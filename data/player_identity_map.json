@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T14:57:27.533Z",
+  "generated_at": "2026-12-20T15:12:55.305Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -3394,7 +3394,7 @@
       "name": "Beaux Collins",
       "normalized_name": "beauxcollins",
       "position": "WR",
-      "team": "ATL",
+      "team": null,
       "sleeper_id": "12889",
       "espn_id": null,
       "gsis_id": null,
@@ -5534,7 +5534,7 @@
       "sleeper_id": "8154",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -14474,7 +14474,7 @@
       "sleeper_id": "11629",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -16082,7 +16082,7 @@
       "sleeper_id": "7587",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -17534,7 +17534,7 @@
       "sleeper_id": "7531",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -19262,7 +19262,7 @@
       "sleeper_id": "13712",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -21682,7 +21682,7 @@
       "name": "Jaleel McLaughlin",
       "normalized_name": "jaleelmclaughlin",
       "position": "RB",
-      "team": null,
+      "team": "LAC",
       "sleeper_id": "11439",
       "espn_id": null,
       "gsis_id": null,
@@ -33422,7 +33422,7 @@
       "sleeper_id": "8161",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -41470,7 +41470,7 @@
       "name": "Riley Patterson",
       "normalized_name": "rileypatterson",
       "position": "K",
-      "team": "BAL",
+      "team": null,
       "sleeper_id": "7922",
       "espn_id": null,
       "gsis_id": null,
@@ -49262,7 +49262,7 @@
       "sleeper_id": "12711",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -50282,7 +50282,7 @@
       "sleeper_id": "10220",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {

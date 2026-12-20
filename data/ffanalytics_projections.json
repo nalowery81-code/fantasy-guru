@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "season": 2026,
-  "generated_at": "2026-12-19 14:59:23 UTC",
+  "generated_at": "2026-12-20 15:14:52 UTC",
   "source": "ffanalytics independent crowd consensus",
   "projection_type": "season_projection_stats",
   "scoring_basis": "unscored source-stat consensus; score at request time with exact league rules",
@@ -21637,6 +21637,42 @@
     },
     {
       "name": "Qadir Ismail",
+      "position": "TE",
+      "gsis_id": null,
+      "sleeper_id": null,
+      "espn_id": null,
+      "consensus_stats": {
+        "pass_att": 0,
+        "pass_comp": 0,
+        "pass_int": 0,
+        "pass_tds": 0,
+        "pass_yds": 0,
+        "rec": 0,
+        "rec_tds": 0,
+        "rec_yds": 0,
+        "rush_att": 0,
+        "rush_tds": 0,
+        "rush_yds": 0
+      },
+      "stat_source_counts": {
+        "pass_att": 1,
+        "pass_comp": 1,
+        "pass_int": 1,
+        "pass_tds": 1,
+        "pass_yds": 1,
+        "rec": 1,
+        "rec_tds": 1,
+        "rec_yds": 1,
+        "rush_att": 1,
+        "rush_tds": 1,
+        "rush_yds": 1
+      },
+      "default_scoring_points": 0,
+      "source_count": 1,
+      "sources": "FanDuel"
+    },
+    {
+      "name": "Hayden Large",
       "position": "TE",
       "gsis_id": null,
       "sleeper_id": null,
