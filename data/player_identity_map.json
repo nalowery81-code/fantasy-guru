@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T15:12:55.305Z",
+  "generated_at": "2026-12-21T18:53:00.818Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -17938,7 +17938,7 @@
       "name": "Gage Larvadain",
       "normalized_name": "gagelarvadain",
       "position": "WR",
-      "team": "BAL",
+      "team": null,
       "sleeper_id": "13101",
       "espn_id": null,
       "gsis_id": null,
@@ -39115,8 +39115,8 @@
     },
     {
       "canonical_player_id": "sleeper:8116",
-      "name": "Pierre Strong Jr.",
-      "normalized_name": "pierrestrongjr",
+      "name": "Pierre Strong",
+      "normalized_name": "pierrestrong",
       "position": "RB",
       "team": "PIT",
       "sleeper_id": "8116",
