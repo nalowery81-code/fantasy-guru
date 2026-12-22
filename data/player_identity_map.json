@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T18:53:00.818Z",
+  "generated_at": "2026-12-22T16:41:21.194Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -7030,7 +7030,7 @@
       "name": "Cameron Dorner",
       "normalized_name": "camerondorner",
       "position": "WR",
-      "team": null,
+      "team": "TEN",
       "sleeper_id": "13962",
       "espn_id": null,
       "gsis_id": null,
@@ -11878,7 +11878,7 @@
       "name": "Darius Slayton",
       "normalized_name": "dariusslayton",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "sleeper_id": "6149",
       "espn_id": "3916945",
       "gsis_id": "00-0035535",
@@ -15734,7 +15734,7 @@
       "sleeper_id": "13968",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -41470,7 +41470,7 @@
       "name": "Riley Patterson",
       "normalized_name": "rileypatterson",
       "position": "K",
-      "team": null,
+      "team": "WAS",
       "sleeper_id": "7922",
       "espn_id": null,
       "gsis_id": null,
