@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T16:41:21.194Z",
+  "generated_at": "2026-12-23T16:32:28.379Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -17146,7 +17146,7 @@
       "name": "Eric Gray",
       "normalized_name": "ericgray",
       "position": "RB",
-      "team": "IND",
+      "team": null,
       "sleeper_id": "10223",
       "espn_id": null,
       "gsis_id": null,
@@ -17938,7 +17938,7 @@
       "name": "Gage Larvadain",
       "normalized_name": "gagelarvadain",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "sleeper_id": "13101",
       "espn_id": null,
       "gsis_id": null,
@@ -25390,7 +25390,7 @@
       "name": "John FitzPatrick",
       "normalized_name": "johnfitzpatrick",
       "position": "TE",
-      "team": "KC",
+      "team": null,
       "sleeper_id": "8500",
       "espn_id": null,
       "gsis_id": null,
@@ -41578,11 +41578,11 @@
       "name": "RJ Maryland",
       "normalized_name": "rjmaryland",
       "position": "TE",
-      "team": null,
+      "team": "PIT",
       "sleeper_id": "13430",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -46154,7 +46154,7 @@
       "sleeper_id": "8227",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
