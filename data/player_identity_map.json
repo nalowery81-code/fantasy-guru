@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T16:32:28.379Z",
+  "generated_at": "2026-12-24T16:25:51.827Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -1498,7 +1498,7 @@
       "name": "Anderson Castle",
       "normalized_name": "andersoncastle",
       "position": "RB",
-      "team": null,
+      "team": "TB",
       "sleeper_id": "14041",
       "espn_id": null,
       "gsis_id": null,
@@ -10102,7 +10102,7 @@
       "name": "Cooper Rush",
       "normalized_name": "cooperrush",
       "position": "QB",
-      "team": null,
+      "team": "PIT",
       "sleeper_id": "4574",
       "espn_id": "2972515",
       "gsis_id": "00-0033662",
@@ -12754,7 +12754,7 @@
       "name": "Dayton Wade",
       "normalized_name": "daytonwade",
       "position": "WR",
-      "team": "MIN",
+      "team": null,
       "sleeper_id": "11964",
       "espn_id": null,
       "gsis_id": null,
@@ -12946,7 +12946,7 @@
       "name": "DeAndre Carter",
       "normalized_name": "deandrecarter",
       "position": "WR",
-      "team": "DET",
+      "team": null,
       "sleeper_id": "2750",
       "espn_id": "2580216",
       "gsis_id": "00-0031763",
@@ -19670,7 +19670,7 @@
       "sleeper_id": "11651",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -20650,7 +20650,7 @@
       "name": "Jack Westover",
       "normalized_name": "jackwestover",
       "position": "TE",
-      "team": "WAS",
+      "team": "NE",
       "sleeper_id": "12045",
       "espn_id": null,
       "gsis_id": null,
@@ -21374,7 +21374,7 @@
       "sleeper_id": "8110",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -25082,7 +25082,7 @@
       "sleeper_id": "11557",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -25390,7 +25390,7 @@
       "name": "John FitzPatrick",
       "normalized_name": "johnfitzpatrick",
       "position": "TE",
-      "team": null,
+      "team": "KC",
       "sleeper_id": "8500",
       "espn_id": null,
       "gsis_id": null,
@@ -27290,7 +27290,7 @@
       "sleeper_id": "5973",
       "espn_id": "3921690",
       "gsis_id": "00-0035249",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     {
@@ -28778,7 +28778,7 @@
       "sleeper_id": "11994",
       "espn_id": null,
       "gsis_id": null,
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -31594,7 +31594,7 @@
       "name": "Lake McRee",
       "normalized_name": "lakemcree",
       "position": "TE",
-      "team": "PIT",
+      "team": "ARI",
       "sleeper_id": "13292",
       "espn_id": null,
       "gsis_id": null,
@@ -34234,7 +34234,7 @@
       "name": "Marquez Valdes-Scantling",
       "normalized_name": "marquezvaldesscantling",
       "position": "WR",
-      "team": "DAL",
+      "team": null,
       "sleeper_id": "5086",
       "espn_id": "3051738",
       "gsis_id": "00-0034272",
@@ -43382,7 +43382,7 @@
       "sleeper_id": "4866",
       "espn_id": "3929630",
       "gsis_id": "00-0034844",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     {
@@ -44434,7 +44434,7 @@
       "name": "Sincere McCormick",
       "normalized_name": "sinceremccormick",
       "position": "RB",
-      "team": "SF",
+      "team": null,
       "sleeper_id": "8220",
       "espn_id": null,
       "gsis_id": null,
@@ -49690,7 +49690,7 @@
       "name": "Ulysses Bentley IV",
       "normalized_name": "ulyssesbentleyiv",
       "position": "RB",
-      "team": "CLE",
+      "team": null,
       "sleeper_id": "12826",
       "espn_id": null,
       "gsis_id": null,
