@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T16:30:29.707Z",
+  "generated_at": "2026-12-26T15:39:33.721Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -44434,7 +44434,7 @@
       "name": "Sincere McCormick",
       "normalized_name": "sinceremccormick",
       "position": "RB",
-      "team": null,
+      "team": "SEA",
       "sleeper_id": "8220",
       "espn_id": null,
       "gsis_id": null,
