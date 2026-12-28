@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T16:04:41.061Z",
+  "generated_at": "2026-12-28T19:58:22.391Z",
   "source": "Sleeper master player endpoint",
   "player_count": 4268,
   "canonical_id_rule": "GSIS when available, otherwise Sleeper ID, otherwise ESPN ID",
@@ -23302,7 +23302,7 @@
       "name": "Jauan Jennings",
       "normalized_name": "jauanjennings",
       "position": "WR",
-      "team": null,
+      "team": "WAS",
       "sleeper_id": "7049",
       "espn_id": "3886598",
       "gsis_id": null,
